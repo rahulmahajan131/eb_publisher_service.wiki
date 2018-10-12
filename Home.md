@@ -7,10 +7,11 @@ All the published topics are saved in a XML file, this service run on embedded t
 ****
 **Technology Used:** Spring boot Rest API,Java,Gradle,StaX Parser.
 
-API Methods:
+**API Methods:**
+
 Eb publisher Api expose 3 services and based on the request the response get sent back to caller in XML format.
 * **Fetch topic by Id**: This service fetch topic based on topicId, request url for this API is "eb/topic/{topicId}".Example: To retrieve topic for id 257, GET request url will be "eb/topic/257".
 
-*** Fetch topics by class-name**: This service fetch all the topics of given class name,request url for this request is
+* **Fetch topics by class-name**: This service fetch all the topics of given class name,request url for this request is
 "ed/class/{className}".
 Example: To retrieve the topics of science class name GET request url will be "eb/class/science"
