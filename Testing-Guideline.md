@@ -13,4 +13,22 @@ Test the API using postman chrome plugin:
 
 Fetch topic by Id:
 
+![](https://github.com/rahulmahajan131/eb_publisher_service/blob/master/src/main/resources/docs/topic_by_id.PNG)
+
+Fetch topic by class name:
+
+![](https://github.com/rahulmahajan131/eb_publisher_service/blob/master/src/main/resources/docs/topic_by_class.PNG)
+
+Fetch all topics:
+
+![](https://github.com/rahulmahajan131/eb_publisher_service/blob/master/src/main/resources/docs/all_topic.PNG)
+
+Topic not found:
+
+![](https://github.com/rahulmahajan131/eb_publisher_service/blob/master/src/main/resources/docs/all_topic.PNG)
+
+Invalid class name:
+
+![](https://github.com/rahulmahajan131/eb_publisher_service/blob/master/src/main/resources/docs/invalid_class.PNG)
+
 
