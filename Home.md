@@ -1,4 +1,4 @@
-                                        ## **Encyclopedia Britannica Publisher Service**
+                                 ## **Encyclopedia Britannica Publisher Service**
 
 # **What is EB publisher service**
 
