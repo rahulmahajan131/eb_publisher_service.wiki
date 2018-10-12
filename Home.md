@@ -23,9 +23,3 @@ Example: To retrieve the topics of science class name GET request url will be "e
 * Empty and null validation for topic Id, API send proper error response for topic id that not found in xml.
 * class name validation, API check the valid class name from list and for invalid request proper error response sent back to user.
 valid class name [animal,art,biography,event,place,plant,science,sport,technology,topic]
-
-
-
-
-
-
