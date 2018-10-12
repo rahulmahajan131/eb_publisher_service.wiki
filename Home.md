@@ -1,6 +1,5 @@
                                         ## **Encyclopedia Britannica Publisher Service**
 
-***
 # **What is EB publisher service**
 
 Eb publisher service is spring boot restful webservice that use to retrieve the published topics based on "topicId" and "class-name".
