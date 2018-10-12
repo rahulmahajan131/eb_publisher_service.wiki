@@ -9,4 +9,6 @@ All the published topics are saved in a XML file, this service run on embedded t
 
 API Methods:
 Eb publisher Api expose 3 services and based on the request the response get sent back to caller in XML format.
+1. Fetch topic by Id: This service fetch topic based on topicId, request url for this API is "eb/topic/{topicId}".
+  Example: To retrieve topic for id 257, GET request url will be "eb/topic/257".
 
