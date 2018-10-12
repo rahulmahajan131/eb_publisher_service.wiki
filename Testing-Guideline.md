@@ -1,18 +1,22 @@
 ## **Testing Guideline**
 
-Start and Test API
+**Start and Test API**
 
 In this testing guideline document we have mentioned 2 approach to start the API.
 
 * **Setup Local developer workspace:**
+ 
+ Clone the project into eclipse and start the API by running PublisherRestApiStarter.java class, this is spring boot 
+ application starter class that launch the Api on embedded tomcat server on default port 8080.
+ the application started successfully, you are ready to consume the API.
 
-Clone the project into eclipse and start the API by running PublisherRestApiStarter.java class, this is spring boot application starter class that launch the Api on embedded tomcat server on default port 8080.
-once the application started successfully, you are ready to consume the API.
-
-* Start executable jar:
+* **Start executable jar:**
   it will launch the Api on embedded tomcat server and on default port 8080, please find the command and jar details.
+please download the jar from below git location
 
-`java -jar eb_publisher_service-0.0.1.jar`
+https://github.com/rahulmahajan131/eb_publisher_service/blob/master/test_Jar/eb_publisher_service-0.0.1.jar
+
+Command: `java -jar eb_publisher_service-0.0.1.jar`
 
 ![](https://github.com/rahulmahajan131/eb_publisher_service/blob/master/src/main/resources/docs/start_jar.PNG)
 
