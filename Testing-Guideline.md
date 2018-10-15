@@ -11,7 +11,7 @@ In this testing guideline document we have mentioned 2 approach to start the API
  the application started successfully, you are ready to consume the API.
 
 * **Start executable jar:**
-  it will launch the Api on embedded tomcat server and on default port 8080, please find the command and jar details.
+  it will launch the Api on embedded tomcat server on default port 8080, please find the command and jar details.
 please download the jar from below git location
 
 https://github.com/rahulmahajan131/eb_publisher_service/blob/master/test_Jar/eb_publisher_service-0.0.1.jar
